@@ -1,0 +1,3 @@
+book,runs,mops_median,mops_min,mops_max,p50_ns,p99_ns,p999_ns,trades
+std::map,5,5.127,4.891,5.567,166,855,2140,379647
+flat array,5,6.532,5.389,6.790,135,820,2210,379647
